@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Actions;;
+namespace App\Actions;
 
 use App\Jobs\AggregateCustomerUsageDay;
 use App\Models\Customer;
